@@ -40,3 +40,11 @@ Version 3.0 of the YouTubers-app included the following additions and functional
 ## **Version 4.0 release**
 
 Version 4.0 of the YouTubers-app included the following additions and functionality:
+
+- The user interface of the app was improved
+- Dokka and KDoc was added to the app via Gradle
+- A jacoco plugin was added to Gradle to generate a website of the code coverage report in the build folder.
+- A Jar file was generated and ran from the terminal via Gradle
+- ktlint was added for linting the Youtuber-app code to check for the programmatic and stylistic errors that occurred throughout the app
+- Gradle logging support was added
+
